@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
+</head>
+<body>
+
+    <h1>Formulários</h1>
+    <!--
+       form -> Formulário
+       input -> Entrada de dados
+       submit -> Enviar formulário
+       button -> botão
+    -->
+    
+    <!--
+    <form action="processa.html" method="POST">
+    
+    -->
+    <form action="processa.html">
+        Email:<br>
+        <input type="text" name="email" placeholder="Digite seu email"> <br>
+
+        Senha:<br>
+        <input type="password" name="senha" placeholder="Digite sua senha"> <br>
+
+        Comentário:<br>
+        <textarea name="comentario" placeholder="Digite seu comentário">Teste</textarea>
+            
+        <br>
+
+        <!-- <input type="submit" value="Entrar"> -->
+
+        <button type="submit">submit</button>
+
+    </form>
+
+    <form action="processa.html" method="GET">
+     <h1>Mais sobre formulários</h1>
+        <h2>Label</h2>
+        <!-- 
+        Label -> Legenda para item da interface
+        for -> para
+        -->
+        <label>
+            Nome:
+            <input type="text" name="nome">
+        </label>
+
+        <br>
+
+        <label for="email">Email:</label>
+        <input type="text" name="email" id="email">
+
+        <br>
+        
+        <h1>Mais elementos de formulário</h1>
+        <h2>Botões de Radio</h2>
+
+        Gênero<br>
+        <input type="radio" name="genero" value="feminino">Feminino
+        <input type="radio" name="genero" value="masculino">Masculino
+        <br><br>
+        <input type="submit" value="cadastrar">
+
+        <h2>Caixas de verificação</h2>
+
+        Estilo musical:<br>
+        
+        <input type="checkbox" name="estilo" value="rock" id="rock">
+        <label for="rock">Rock</label>
+
+        <input type="checkbox" name="estilo" value="sertanejo" id="sertanejo">
+         <label for="sertanejo">Sertanejo</label>
+
+        <input type="checkbox" name="estilo" value="pagode" id="pagode">
+        <label for="pagode">Pagode</label>
+
+        <br><br>
+        <input type="submit" value="cadastrar">
+
+        <br>
+        <h2>Lista suspensa</h2>
+        Estado:
+        <select name="estado">
+            <option value="">Selecione</option>
+            <option value="SP">São Paulo</option>
+            <option value="RJ">Rio de Janeiro</option>
+            <option value="MG">Minas Gerais</option>
+        </select>
+
+        <br><br>
+        <h2>Upload de Arquivos</h2>
+        Upload de arquivos:<br>
+        <input type="file" name="arquivo">
+        <br><br>
+        <input type="submit" value="Enviar">
+
+    </form>
+
+    <fomr>
+    <h2>Fieldset & legend</h2>
+
+    <!-- 
+      fildset -> Agrupamento de elementos
+      legend -> Legenda para o fieldset
+    -->
+    <fieldset>
+        <legend>Dados Pessoais</legend>
+        <!-- Conteúdo do fieldset -->
+         <label for="nome">Nome</label>
+         <input type="text" name="nome" placeholder="Digite seu nome" id="nome"><br>
+
+
+        <label for="email2">Email</label>
+        <input type="text" name="email" id="email2" placeholder="Digite seu email" id="email2"> <br>
+
+        <label for="senha">Senha</label>
+        <input type="password" name="senha" id="senha" placeholder="Digite sua senha" id="senha2"> <br>
+
+    </fieldset>
+
+    <fieldset>
+        <legend>Informações adicionais</legend>
+        <!-- Conteúdo do fieldset -->
+         Gênero<br>
+        <input type="radio" name="genero" value="feminino">Feminino
+        <input type="radio" name="genero" value="masculino">Masculino
+        
+
+    </fieldset>
+
+
+    </fomr>
+
+    
+</body>
+</html>
